@@ -1,17 +1,21 @@
-# cw15
+# Inventory App with Firestore
 
-A new Flutter project.
+## Features
+- Real-time updates using StreamBuilder
+- CRUD operations (Add, Update, Delete)
+- Form validation
+- Search functionality (Enhanced Feature 1)
+- Total inventory value calculation (Enhanced Feature 2)
 
-## Getting Started
+## Tech Used
+- Flutter
+- Firebase Firestore
 
-This project is a starting point for a Flutter application.
+## How to Run
+flutter pub get
+flutter run
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Reflection
+- Learned Firestore streams
+- Understood clean architecture
+- Improved validation handling
